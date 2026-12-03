@@ -1,14 +1,17 @@
 <script setup lang="ts">
 import Header from './components/shared/header.vue';
-import Layout from './layout/layout.vue';
 
 </script>
 
 <template>
- <Layout>
-     <Header />
-     <RouterView />
- </Layout>
+    <Header />
+    <div class="page-content">
+        <RouterView />
+    </div>
 </template>
 
-<style scoped></style>
+<style scoped>
+.page-content {
+    padding-top: 150px;
+}
+</style>
