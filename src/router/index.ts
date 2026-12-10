@@ -15,7 +15,7 @@ const router = createRouter({
   ],
 });
 
-export const routesItem = [
+export const RouteItem = [
   { label: 'Statistics', path: '/stats' },
   { label: 'Inventory', path: '/inventory' },
   { label: 'Quests', path: '/quests' },

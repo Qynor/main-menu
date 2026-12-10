@@ -12,6 +12,6 @@ import Header from './components/shared/header.vue';
 
 <style scoped>
 .page-content {
-    padding-top: 150px;
+    padding-top: 220px;
 }
 </style>

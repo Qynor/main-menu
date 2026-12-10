@@ -1,20 +1,24 @@
 <script setup lang="ts">
-import Equipment from './Equipment.vue';
-
+import InventoryLeft from './InventoryLeft.vue';
+import InventoryMain from './InventoryMain.vue';
+import InventoryRight from './InventoryRight.vue';
 </script>
 
 <template>
- <div class="inventory">
-     <div class="row">
-         <Equipment />
-     </div>
- </div>
+    <div class="container">
+        <div id="row">
+            <InventoryLeft />
+            <InventoryMain />
+            <InventoryRight />
+        </div>
+    </div>
 </template>
 
 <style scoped lang="css">
-.inventory > .row {
+
+#row {
     display: grid;
-    grid-template-columns: minmax(196px, 1fr) minmax(400px, 2fr) minmax(250px, 1fr);
-    gap: 24px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr);
 }
+
 </style>
